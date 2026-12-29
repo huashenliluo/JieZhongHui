@@ -1,0 +1,9 @@
+extension["界钟会"]={
+	intro:"",
+	author:"离洛",
+	netdisk:"",
+	forum:"",
+	version:"3.3.7",
+	files:["info.json","README.md","LICENSE"],
+	size:"19.6MB"
+};
