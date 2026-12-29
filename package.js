@@ -5,5 +5,5 @@ extension["界钟会"]={
 	forum:"",
 	version:"3.3.7",
 	files:["info.json","README.md","LICENSE"],
-	size:"19.6MB"
+	size:"27.3MB"
 };

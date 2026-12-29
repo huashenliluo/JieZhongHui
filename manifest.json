@@ -1,6 +1,6 @@
 {
   "version": "3.3.7",
-  "update": "3.3.7 更新：新增陆抗、文鸯、神姜维等武将及新技能，详见群公告。",
+  "update": "3.3.7 更新：新增界黄忠、陆抗、谋黄盖、刘晔、神姜维等武将及新技能，新增卡牌霹雳车，详见群公告。",
   "files": {
     "LICENSE": "7713a1753ce88f2c7e6b054ecc8e4c786df76300",
     "README.md": "ae44363ad98515e4cf5a926d8670af2c3a447fc6",
@@ -293,7 +293,7 @@
     "image/zxin_zhugeliang1.jpg": "8526c4cba0740773bd861680b18613926c9d19de",
     "image/zxin_zhugezhan.jpg": "cf93417957d2e425f4aa6bf9f43e9f5145d63788",
     "info.json": "782ef4e43b144b65b567d2b08f69264b6f20e774",
-    "package.js": "214c75b161d7f732edff0e1d454eb13bac798342",
+    "package.js": "e726325c7686855e8607d83d4c1a96014c50c6cf",
     "precontent.js": "db9cfd4a28020b0b320f41093916e5a9450723e4",
     "skills.js": "9660e6f42feb00ed2c9883be6b675dbbeff6ec7f",
     "translates.js": "9664ef24e997ad4cc01af81834d6a91c981675ca",
