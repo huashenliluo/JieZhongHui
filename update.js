@@ -6,7 +6,7 @@ import { createProgress } from "../../../noname/library/update.js";
 // 自动：游戏 content 阶段按配置调用 update(false)，每次会话只检查一次。
 // 更新源为公开仓库 huashenliluo/JieZhongHui，清单 manifest.json 记录每个文件相对扩展目录的路径与 SHA-1。
 const EXT_NAME = "界钟会";
-const REPO_BASE = "https://raw.githubusercontent.com/huashenliluo/JieZhongHui/refs/heads/main/";
+const REPO_BASE = "https://raw.githubusercontent.com/huashenliluo/JieZhongHui/main/";
 // 与设置项 update_source 的选项编号一一对应：
 // 0 扩展官方源 / 1 GitHub官方源 / 2 gh-proxy全球镜像 / 3 gh-proxy国内镜像 / 4 tvv.tw镜像源
 const MIRRORS = ["https://proxy.aestarin.com/", "", "https://gh-proxy.com/", "https://hk.gh-proxy.com/", "https://tvv.tw/"];
